@@ -24,7 +24,7 @@ The `notebooks` folder contains code to analyze and visualize detected features 
 * The `CGNet` folder contains code to generate and analyze atmospheric rivers (ARs) and tropical cyclones (TCs) via [CGNet/ClimateNet](https://github.com/andregraubner/ClimateNet).
   * `cgnet_*.ipynb`: Preprocessing, training, inference, evaluation, and tracking with CGNet.
   * `ClimateNet_*.ipynb`: Analyze and visualize detected ARs and TCs in climate model output and reanalysis products.
-  * `Data_Processing_*.ipynb`: Process CESM output for input to CGNet.
+  * `Data_Processing_*.ipynb`: Process CESM and MERRA-2 output for input to CGNet.
 * The `PolarARs` folder contains code to train polar versions of CGNet to detect atmospheric rivers (work in progress).
 
 ## Scripts
